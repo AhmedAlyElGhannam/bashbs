@@ -12,8 +12,8 @@ extern "C" {
 
 #include "bit_math.h"
 #include "std_types.h"
-#include "spob_memory/spob_memory.h"
-#include "spob_string/spob_string.h"
+#include <spobutils/spob_memory.h>
+#include <spobutils/spob_string.h>
 
 #ifdef __cplusplus
 }

@@ -4,9 +4,9 @@
 #include <stddef.h>
 #include <stdint.h>
 
-void* memset(void* ptr, int c, size_t size);
-int memcmp(void* s1, void* s2, int count);
-void* memcpy(void* dest, void* src, int len);
+void* mem_set(void* ptr, int c, size_t size);
+int mem_cmp(void* s1, void* s2, int count);
+void* mem_cpy(void* dest, void* src, int len);
 
 #endif
 

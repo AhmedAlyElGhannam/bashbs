@@ -1,7 +1,7 @@
 #include "spob_memory.h"
 
 // this function fills a contiguous block of memory with a value 'c'
-void* memset(void* ptr, int c, size_t size)
+void* mem_set(void* ptr, int c, size_t size)
 {
     char* c_ptr = (char*) ptr;
     for (int i = 0; i < size; i++)
@@ -11,7 +11,7 @@ void* memset(void* ptr, int c, size_t size)
     return ptr;
 }
 
-int memcmp(void* s1, void* s2, int count)
+int mem_cmp(void* s1, void* s2, int count)
 {
     char* c1 = s1;
     char* c2 = s2;
@@ -27,7 +27,7 @@ int memcmp(void* s1, void* s2, int count)
     return 0;
 }
 
-void* memcpy(void* dest, void* src, int len)
+void* mem_cpy(void* dest, void* src, int len)
 {
     char *d = (char*) dest;
     char *s = (char*) src;
