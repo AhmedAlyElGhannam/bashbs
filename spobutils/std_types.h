@@ -29,7 +29,7 @@ typedef float64 f64;
 
 // for casting
 #define $1 (int8 *)
-#define $2 (int 16)
+#define $2 (int16)
 #define $4 (int32)
 #define $8 (int64)
 #define $c (char *)

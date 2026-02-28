@@ -4,7 +4,7 @@ project(SPOB)
 
 file(GLOB_RECURSE ${PROJECT_NAME}_SRC_FILES ${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp)
 
-add_executable(${PROJECT_NAME} "${${PROJECT_NAME}_SRC_FILES}")
+add_executable(${PROJECT_NAME} "${${PROJECT_NAME}_SRC_FILES}" main.cpp)
 
 target_include_directories(${PROJECT_NAME} PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/inc)
 
